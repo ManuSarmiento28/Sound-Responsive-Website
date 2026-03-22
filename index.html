@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sound Reactive Image</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+  <h1>Sound Responsive Website</h1>
+  <p class="subtitle">Click the button and allow microphone access.</p>
+
+  <button id="startBtn">Enable Microphone</button>
+  <p id="status">Status: waiting</p>
+  <p id="volumeText">Volume: 0</p>
+
+   <div class="imageBox">
+   <img id="reactImg" src="cat.png" alt="Reactive image" />
+   </div>
+
+    <div class="bars">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    </div>
+  </div>
+
+<script src="sketch.js"></script>
+</body>
+</html>

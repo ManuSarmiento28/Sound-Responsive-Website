@@ -1,0 +1,81 @@
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: rgb(20, 20, 30);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.15s ease;
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #d0d0d0;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: white;
+  color: black;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+#status,
+#volumeText {
+  margin: 8px 0;
+}
+
+.imageBox {
+  margin: 25px auto;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#reactImg {
+  width: 180px;
+  transition: transform 0.08s linear, filter 0.08s linear;
+  display: block;
+}
+
+.bars {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.bar {
+  width: 25px;
+  height: 20px;
+  background: #8ce99a;
+  border-radius: 10px;
+  transition: height 0.08s linear;
+}
